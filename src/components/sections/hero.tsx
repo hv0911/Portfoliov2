@@ -160,7 +160,7 @@ export function HeroSection({ data }: HeroSectionProps) {
             variants={fadeUp}
             className="mt-16 flex flex-wrap items-center justify-center gap-6 text-xs font-medium uppercase tracking-[0.15em] text-muted-foreground/60"
           >
-            {["Python", "LangChain", "Gemini", "FastAPI", "Next.js", "AWS"].map(
+            {["Python", "LangChain", "LangGraph", "Gemini", "RAG", "MCP"].map(
               (tech) => (
                 <span
                   key={tech}

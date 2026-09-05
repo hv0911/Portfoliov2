@@ -15,35 +15,34 @@ import type {
 
 export const heroContent: HeroContent = {
   headline: "Harsh Verma",
-  subtitle: "AI Engineer & Full Stack Developer",
+  subtitle: "AI Engineer",
   description:
-    "I architect and build production AI systems — from RAG pipelines and LLM integrations to scalable backend APIs and enterprise web applications. Currently engineering AI-powered solutions for enterprise and government clients.",
+    "AI Engineer (3.5+ yrs) specializing in production RAG, agentic systems, and self-hosted LLM deployments for enterprise and government clients. Built and shipped bilingual RAG platforms (80K+ documents), MCP-based conversational analytics tools, and multi-agent orchestration systems.",
   ctaPrimary: { label: "View Projects", href: "#projects" },
   ctaSecondary: { label: "Ask My AI", href: "#assistant" },
   roles: [
     "AI Engineer",
     "GenAI Engineer",
     "LLM Engineer",
-    "Full Stack Developer",
     "Backend Engineer",
   ],
 };
 
 export const aboutContent: AboutContent = {
-  bio: "I'm an AI Engineer with 3.5+ years of experience building production systems at the intersection of artificial intelligence and full-stack development. My work spans designing RAG architectures, integrating LLMs into enterprise workflows, and building the APIs and interfaces that bring AI capabilities to end users. I approach every project with a systems-thinking mindset — understanding that great AI products require solid engineering foundations.",
+  bio: "I'm an AI Engineer with 3.5+ years of experience specializing in production RAG, agentic systems, and self-hosted LLM deployments for enterprise and government clients. Built and shipped bilingual RAG platforms (80K+ documents), MCP-based conversational analytics tools, and multi-agent orchestration systems. I specialize in taking AI from prototype to production — handling everything from document intelligence pipelines and fine-tuning local models to building the backend APIs that serve them at scale.",
   focusAreas: [
-    "AI Applications",
     "RAG Systems",
-    "LLM Integration",
-    "Backend APIs",
-    "Enterprise Solutions",
-    "Full Stack Development",
+    "Agentic Systems",
+    "Multi-Agent Systems",
+    "MCP Tools",
+    "Self-Hosted LLMs",
+    "AI Backend APIs",
   ],
   profileImage: "/images/profile_photo.jpg",
   stats: [
     { label: "Years Experience", value: "3.5+" },
     { label: "Client Domains", value: "Enterprise & Government" },
-    { label: "Engineering Focus", value: "AI + Full Stack" },
+    { label: "Engineering Focus", value: "AI & ML" },
   ],
 };
 
@@ -51,166 +50,135 @@ export const experienceEntries: ExperienceEntry[] = [
   {
     id: "exp-1",
     role: "AI Engineer",
-    company: "Canopus Infosystems",
+    company: "Canopus Infosystems Pvt. Ltd.",
     companyDescription:
-      "Enterprise technology consultancy delivering solutions for government and private sector clients.",
-    period: "2023 — Present",
+      "Enterprise technology consultancy delivering AI and software solutions. Joined the ADEO AI team after a successful technical evaluation led by an ADEO Senior Specialist, building production AI for a UAE government entity.",
+    period: "Feb 2023 — Present",
     description:
-      "Leading the development of AI-powered applications for enterprise and government clients. Designing and implementing Retrieval Augmented Generation systems, building scalable backend APIs, and developing full-stack web applications that serve critical business operations.",
+      "Delivered AI engineering and backend implementation across 5+ production systems — bilingual RAG platforms, agentic BI assistants, self-hosted LLM deployments, and multi-agent orchestration — across multiple iterations.",
     achievements: [
-      "Architected and deployed RAG-based document intelligence systems for enterprise document processing",
-      "Built production LLM integration pipelines using LangChain and Google Gemini for automated content workflows",
-      "Designed RESTful APIs with FastAPI serving high-throughput enterprise applications",
-      "Developed full-stack web applications with React/Next.js frontends and Python backends",
-      "Implemented Redis-based caching layers reducing API response times for data-intensive operations",
-      "Delivered government-compliant solutions meeting strict security and accessibility requirements",
+      "Built scalable AI applications with 98%+ accuracy for solving complex business problems across multiple domains",
+      "Architected a multi-format ingestion pipeline processing 80,000+ legacy/scanned government documents into 4M+ chunks with vLLM + PaddleOCR for layout-aware parsing and VLM-based visual extraction",
+      "Built a NL-to-insights platform over PowerBI workspaces backed by a custom PowerBI MCP server exposing 10+ tools",
+      "Reduced PowerBI query latency from ~40s to <10s by pre-indexing workspace schema and metadata caching",
+      "Boosted DAX generation accuracy from 70% to 99%+ via template-guided generation with pre-execution validation and safety guardrails",
+      "Designed multi-agent orchestration routing queries across 3 domain agents (PowerBI Analytics, Survey Analytics, CRM Complaints) for unified cross-domain analytics",
+      "Presented technical architectures and AI strategies to stakeholders, contributing to approval/continuation of 60%+ of proposed initiatives",
     ],
     techStack: [
       "Python",
       "FastAPI",
       "LangChain",
-      "Google Gemini",
-      "React",
-      "Next.js",
-      "TypeScript",
+      "LangGraph",
+      "vLLM",
+      "MCP",
+      "FAISS",
+      "Qdrant",
       "MongoDB",
       "PostgreSQL",
-      "Redis",
-      "AWS",
+      "Celery",
       "Docker",
+      "CrewAI",
     ],
     order: 1,
-  },
-  {
-    id: "exp-2",
-    role: "Full Stack Developer",
-    company: "Canopus Infosystems",
-    period: "2022 — 2023",
-    description:
-      "Built and maintained enterprise web applications for government and private sector clients. Transitioned into AI engineering as the team expanded its capabilities into LLM-powered solutions.",
-    achievements: [
-      "Developed enterprise web applications using Angular and React with Node.js backends",
-      "Built and maintained RESTful APIs using Flask and FastAPI for government projects",
-      "Implemented database architectures using MongoDB and PostgreSQL for complex data models",
-      "Created automated testing pipelines and CI/CD workflows with Docker and AWS",
-      "Collaborated directly with government stakeholders to translate requirements into technical solutions",
-    ],
-    techStack: [
-      "Python",
-      "Flask",
-      "Angular",
-      "React",
-      "Node.js",
-      "TypeScript",
-      "MongoDB",
-      "PostgreSQL",
-      "Docker",
-      "AWS",
-    ],
-    order: 2,
   },
 ];
 
 export const skills: Skill[] = [
+  // AI/LLM
+  { id: "s-5", name: "RAG", category: "ai-ml", order: 1 },
+  { id: "s-6", name: "LLMs", category: "ai-ml", order: 2 },
+  { id: "s-40", name: "Multi-Agent Systems", category: "ai-ml", order: 3 },
+  { id: "s-10", name: "LangGraph", category: "ai-ml", order: 4 },
+  { id: "s-9", name: "MCP", category: "ai-ml", order: 5 },
+  { id: "s-8", name: "Embeddings", category: "ai-ml", order: 6 },
+  { id: "s-52", name: "Reranking", category: "ai-ml", order: 7 },
+  { id: "s-53", name: "VLMs", category: "ai-ml", order: 8 },
+
+  // Frameworks
+  { id: "s-13", name: "FastAPI", category: "backend", order: 1 },
+  { id: "s-4", name: "LangChain", category: "backend", order: 2 },
+  { id: "s-14", name: "Flask", category: "backend", order: 3 },
+  { id: "s-15", name: "Node.js", category: "backend", order: 4 },
+  { id: "s-54", name: "CrewAI", category: "backend", order: 5 },
+
+  // Models/Serving
+  { id: "s-12", name: "OpenAI", category: "llm-providers", order: 1 },
+  { id: "s-31", name: "Anthropic", category: "llm-providers", order: 2 },
+  { id: "s-32", name: "Ollama", category: "llm-providers", order: 3 },
+  { id: "s-33", name: "vLLM", category: "llm-providers", order: 4 },
+
   // Programming
   { id: "s-1", name: "Python", category: "programming", order: 1 },
-  { id: "s-2", name: "TypeScript", category: "programming", order: 2 },
-  { id: "s-3", name: "JavaScript", category: "programming", order: 3 },
+  { id: "s-55", name: "SQL", category: "programming", order: 2 },
+  { id: "s-2", name: "TypeScript", category: "programming", order: 3 },
+  { id: "s-3", name: "JavaScript", category: "programming", order: 4 },
 
-  // AI & ML
-  { id: "s-4", name: "LangChain", category: "ai-ml", order: 1 },
-  { id: "s-5", name: "RAG", category: "ai-ml", order: 2 },
-  { id: "s-6", name: "LLMs", category: "ai-ml", order: 3 },
-  { id: "s-7", name: "Prompt Engineering", category: "ai-ml", order: 4 },
-  { id: "s-8", name: "Embeddings", category: "ai-ml", order: 5 },
-  { id: "s-9", name: "Model Context Protocol (MCP)", category: "ai-ml", order: 6 },
-  { id: "s-10", name: "LangGraph", category: "ai-ml", order: 7 },
+  // Vector/Data
+  { id: "s-41", name: "FAISS", category: "databases", order: 1 },
+  { id: "s-56", name: "Qdrant", category: "databases", order: 2 },
+  { id: "s-18", name: "PostgreSQL", category: "databases", order: 3 },
+  { id: "s-17", name: "MongoDB", category: "databases", order: 4 },
+  { id: "s-19", name: "Redis", category: "databases", order: 5 },
+  { id: "s-42", name: "ChromaDB", category: "databases", order: 6 },
+  { id: "s-57", name: "PineCone", category: "databases", order: 7 },
 
-  // LLM Providers
-  { id: "s-11", name: "Google Gemini", category: "llm-providers", order: 1 },
-  { id: "s-12", name: "OpenAI", category: "llm-providers", order: 2 },
-  { id: "s-31", name: "Anthropic", category: "llm-providers", order: 3 },
-  { id: "s-32", name: "Ollama", category: "llm-providers", order: 4 },
-  { id: "s-33", name: "vLLM", category: "llm-providers", order: 5 },
+  // Evaluation/Safety
+  { id: "s-58", name: "RAGAS", category: "tools", order: 1 },
+  { id: "s-59", name: "LangSmith", category: "tools", order: 2 },
+  { id: "s-60", name: "LLM-as-Judge", category: "tools", order: 3 },
+  { id: "s-61", name: "Guardrails", category: "tools", order: 4 },
+  { id: "s-62", name: "PII Detection", category: "tools", order: 5 },
 
-  // Backend
-  { id: "s-13", name: "FastAPI", category: "backend", order: 1 },
-  { id: "s-14", name: "Flask", category: "backend", order: 2 },
-  { id: "s-15", name: "Node.js", category: "backend", order: 3 },
-  { id: "s-16", name: "Next.js API Routes", category: "backend", order: 4 },
-  { id: "s-34", name: "REST APIs", category: "backend", order: 5 },
-  { id: "s-35", name: "GraphQL", category: "backend", order: 6 },
-  { id: "s-36", name: "WebRTC", category: "backend", order: 7 },
-  { id: "s-37", name: "Server-Sent Events (SSE)", category: "backend", order: 8 },
-  { id: "s-38", name: "Real-time Communication", category: "backend", order: 9 },
-
-  // Databases
-  { id: "s-17", name: "MongoDB", category: "databases", order: 1 },
-  { id: "s-18", name: "PostgreSQL", category: "databases", order: 2 },
-  { id: "s-19", name: "Redis", category: "databases", order: 3 },
-
-  // Cloud & DevOps
-  { id: "s-20", name: "AWS", category: "cloud-devops", order: 1 },
-  { id: "s-21", name: "Docker", category: "cloud-devops", order: 2 },
-  { id: "s-22", name: "Vercel", category: "cloud-devops", order: 3 },
-
-  // Frontend
-  { id: "s-23", name: "React", category: "frontend", order: 1 },
-  { id: "s-24", name: "Next.js", category: "frontend", order: 2 },
-  { id: "s-25", name: "Angular", category: "frontend", order: 3 },
-  { id: "s-26", name: "TailwindCSS", category: "frontend", order: 4 },
-
-  // Tools
-  { id: "s-27", name: "Git", category: "tools", order: 1 },
-  { id: "s-28", name: "VS Code", category: "tools", order: 2 },
-  { id: "s-29", name: "Postman", category: "tools", order: 3 },
-  { id: "s-30", name: "Linux", category: "tools", order: 4 },
+  // Infrastructure
+  { id: "s-21", name: "Docker", category: "cloud-devops", order: 1 },
+  { id: "s-63", name: "Kubernetes", category: "cloud-devops", order: 2 },
+  { id: "s-20", name: "AWS", category: "cloud-devops", order: 3 },
+  { id: "s-48", name: "GCP", category: "cloud-devops", order: 4 },
+  { id: "s-64", name: "CI/CD", category: "cloud-devops", order: 5 },
 ];
 
 export const featuredProjects: Project[] = [
   {
     id: "proj-1",
-    slug: "sovereign-document-intelligence",
-    title: "Sovereign Document Intelligence Platform (Government RAG)",
+    slug: "enterprise-document-intelligence",
+    title: "Enterprise Document Intelligence & RAG Platform",
     overview:
-      "A high-security, on-premises RAG system built for government entities, managing semantic search and classification for 80,000+ sensitive documents across sectors (education, economy, health, sports).",
+      "A bilingual, high-security RAG platform processing 80,000+ legacy/scanned government documents into 4M+ searchable chunks with layout-aware parsing and VLM-based visual extraction.",
     problem:
       "Reviewing 80k+ highly sensitive documents in disparate formats (PDFs, scanned docs, PPTX, HTML emails, XLSX, Markdown) required manual review and lacked unified semantic search. Strict data residency regulations required a completely local, on-premises AI deployment without external API dependencies.",
     responsibilities: [
-      "Engineered a complex multi-stage text extraction pipeline handling layout detection, table extraction, and PaddleOCR integration.",
+      "Architected a multi-format ingestion pipeline processing 80,000+ legacy/scanned government documents into 4M+ chunks, benchmarking Tesseract, EasyOCR, and Docling before finalizing vLLM + PaddleOCR for layout-aware parsing and VLM-based visual extraction.",
+      "Designed an end-to-end 5-stage pipeline combining layout-aware parsing, VLM extraction, hybrid BM25 chunking, bilingual embeddings, and scalable FAISS indexing.",
+      "Boosted retrieval accuracy ~5% by migrating to BAAI/bge-m3 (dual English/Arabic support) and adding a bge-reranker-v2-m3 cross-encoder to filter irrelevant top-k results before LLM context injection.",
       "Deployed self-hosted, OpenAI-compatible local LLM endpoints via vLLM on enterprise GPUs.",
       "Implemented asynchronous document ingestion using Celery and MongoDB as a message broker to queue processing tasks.",
-      "Designed metadata tagging logic classifying documents by sector and generating automated short and detailed summaries.",
-      "Built a hybrid search retrieval system matching keyword search (BM25 style) with dense vectors stored in a local FAISS index.",
-      "Built self-hosted observability hooks tracking LLM tokens/sec, queue latencies, and retrieval quality.",
     ],
     techStack: [
       "Python",
       "FastAPI",
       "LangChain",
       "PaddleOCR",
+      "vLLM",
+      "BAAI/bge-m3",
+      "FAISS",
       "Celery",
       "MongoDB",
-      "Hugging Face models",
-      "Unstructured",
-      "FAISS",
-      "vLLM",
-      "Re-ranking models",
       "Docker",
     ],
     challenges: [
       "Extracting tabular and text data from low-resolution scanned PDFs and images containing multi-column layouts.",
-      "Rate limits and memory allocation conflicts during parallel document processing on local GPU hosts.",
+      "Benchmarking multiple OCR engines (Tesseract, EasyOCR, Docling) before settling on vLLM + PaddleOCR.",
       "Balancing chunk size overlap to ensure context recall without exceeding local model context limits.",
     ],
     decisions: [
       "Used local FAISS file-based indices to guarantee data sovereignty and zero dependency on cloud databases.",
-      "Implemented a Celery broker-worker system to isolate ingestion resources from API query resources.",
-      "Integrated a local cross-encoder re-ranking model to boost top-K search precision prior to prompt generation.",
+      "Migrated to BAAI/bge-m3 bilingual embeddings for dual English/Arabic support.",
+      "Integrated a bge-reranker-v2-m3 cross-encoder to boost top-K search precision prior to prompt generation.",
     ],
     lessonsLearned: [
       "Document pre-processing (layout detection, noise reduction) represents 60% of the effort in building a production RAG system.",
-      "Local GPU resource constraints require strict pooling and queuing logic to prevent Out-Of-Memory (OOM) failures under heavy loads.",
+      "Bilingual embedding models dramatically improve retrieval quality in multilingual document corpora.",
     ],
     screenshots: [],
     category: "featured",
@@ -218,21 +186,20 @@ export const featuredProjects: Project[] = [
   },
   {
     id: "proj-2",
-    slug: "powerbi-mcp-assistant",
-    title: "PowerBI MCP Assistant (Conversational Analytics Agent)",
+    slug: "powerbi-conversational-analytics",
+    title: "PowerBI Conversational Analytics Assistant",
     overview:
-      "An agentic assistant leveraging the Model Context Protocol (MCP) and LangGraph to browse PowerBI workspaces, analyze dataset schemas, validate parameters, and execute safe DAX queries.",
+      "A NL-to-insights platform over PowerBI workspaces (intent classification → table/column selection → DAX generation → execution → visual rendering), backed by a custom PowerBI MCP server exposing 10+ tools.",
     problem:
-      "Business teams spent hours writing and debugging complex DAX queries. The assistant needed a secure way to dynamically read workspaces and schema metadata to answer questions with exact live queries without executing dangerous statements.",
+      "Business teams spent hours writing and debugging complex DAX queries. Direct LLM DAX generation had only ~70% accuracy. The assistant needed a secure way to dynamically read workspaces and schema metadata to answer questions with exact live queries.",
     responsibilities: [
-      "Developed custom MCP (Model Context Protocol) tools exposing actions like listing workspaces, fetching schemas, and executing DAX.",
-      "Built a dual-path intent classifier distinguishing metadata queries (schemas/datasets) from direct data analytical queries.",
-      "Formulated a metadata synchronization pipeline indexing unique column values and ranges to assist the LLM in understanding actual data formats.",
-      "Implemented a schema validator comparing LLM-generated targets with real dataset dimensions before execution, outputting helpful corrections (e.g. telling the user '2025 data does not exist in dataset').",
-      "Crafted dynamic template injection to lock down output format, forcing the local LLM to generate structured JSON parameters rather than raw text.",
+      "Built a NL-to-insights platform over PowerBI workspaces with intent classification, table/column selection, DAX generation, execution, and visual rendering.",
+      "Developed a custom PowerBI MCP server exposing 10+ tools for workspace browsing, schema analysis, and DAX execution.",
+      "Reduced query latency from ~40s to <10s by pre-indexing workspace schema upfront and routing queries via a fast-path/slow-path strategy powered by metadata caching.",
+      "Resolved direct-LLM DAX generation failures by shifting to template-guided generation with pre-execution validation and safety guardrails, boosting accuracy from 70% to 99%+.",
     ],
     techStack: [
-      "MCP (Model Context Protocol)",
+      "MCP",
       "Python",
       "LangChain",
       "LangGraph",
@@ -242,16 +209,16 @@ export const featuredProjects: Project[] = [
       "DAX",
     ],
     challenges: [
-      "Hand-off logic between workspace discovery and dataset schema query inside LangGraph loop.",
-      "Preventing LLMs from hallucinating column names and filters when compiling DAX scripts.",
+      "Query latency of ~40s was unacceptable for interactive analytics.",
+      "Direct LLM DAX generation had only 70% accuracy — hallucinated column names and filters.",
     ],
     decisions: [
-      "Maintained workspace definitions and schemas in ChromaDB vector index to dynamically inject relevant tables into the context window.",
-      "Implemented validator layers that inspect columns against known PBI metadata maps before sending the query to the PowerBI REST API.",
+      "Pre-indexed workspace schema upfront with fast-path/slow-path routing via metadata caching.",
+      "Shifted to template-guided DAX generation with pre-execution validation and safety guardrails.",
     ],
     lessonsLearned: [
-      "Restricting LLM parameters with schema templates yields 100% deterministic code compilation over unstructured generations.",
-      "Observability of context size and prompt reduction is essential for maintaining prompt processing speed in local agents.",
+      "Template-guided generation with validation yields 99%+ accuracy vs. 70% for raw LLM generation.",
+      "Pre-indexing metadata eliminates 75% of query latency in conversational analytics.",
     ],
     screenshots: [],
     category: "featured",
@@ -259,37 +226,36 @@ export const featuredProjects: Project[] = [
   },
   {
     id: "proj-3",
-    slug: "worldfact-analytics-dashboard",
-    title: "WorldFact Analytics Dashboard (Sovereign Intelligence Platform)",
+    slug: "multi-agent-cross-platform-analytics",
+    title: "Multi-Agent Orchestration & Cross-Platform Analytics System",
     overview:
-      "A high-security, national-level intelligence dashboard designed to unify fragmented government databases with global economic datasets (World Bank, IMF, UN) to track trade, FDI, and diplomatic engagements in a single model.",
+      "An orchestration layer routing queries across 3 domain agents (PowerBI Analytics, Survey Analytics, CRM Complaints) for unified cross-domain analytics, correlating CRM complaints with survey observations across 50+ districts in 3 Abu Dhabi regions.",
     problem:
-      "Government planners lacked a unified dashboard to synthesize diplomatic records and foreign direct investment indexes. Consolidating secure diplomatic data, FDI metrics, and international agreements into a single interface while ensuring zero leak of sensitive intelligence was critical.",
+      "Analytics data was siloed across PowerBI, survey systems, and CRM platforms. Cross-domain queries required manual correlation. Ambiguous requests misrouted between domain agents.",
     responsibilities: [
-      "Deployed self-hosted, OpenAI-compatible local LLM endpoints on isolated air-gapped systems.",
-      "Developed automated reporting pipelines generating natural language brief logs from complex economic indicators.",
-      "Built secure Playwright ETL scripts scraping international databases to sync FDI indexes.",
-      "Architected the backend routing and integration layer using Python and Conda environment configurations.",
+      "Designed an orchestration layer routing queries across 3 domain agents (PowerBI Analytics, Survey Analytics, CRM Complaints) for unified cross-domain analytics.",
+      "Refined agent persona definitions across 3 iterations to improve query-classification accuracy on ambiguous cross-domain requests.",
+      "Built pipelines correlating CRM complaints with survey observations across 50+ districts in 3 Abu Dhabi regions to surface operational alignment insights.",
     ],
     techStack: [
       "Python",
-      "FastAPI",
       "LangChain",
-      "Playwright",
-      "Self-hosted LLMs",
-      "Linux",
-      "Conda",
+      "LangGraph",
+      "FastAPI",
+      "CrewAI",
+      "MongoDB",
     ],
     challenges: [
-      "Syncing unstructured PDF international treaties with structured economic database formats.",
-      "Managing Conda environments and compilation packages in an air-gapped server environment.",
+      "Ambiguous cross-domain requests misclassified between domain agents.",
+      "Correlating unstructured CRM complaints with structured survey data across 50+ districts.",
     ],
     decisions: [
-      "Built a self-hosted pipeline to guarantee complete data residency.",
-      "Structured reporting tasks using worker queues to guarantee consistent pipeline completion.",
+      "Iteratively refined agent persona definitions to improve classification accuracy.",
+      "Built correlation pipelines matching CRM and survey data at the district level.",
     ],
     lessonsLearned: [
-      "Developing air-gapped systems requires deep configuration discipline as external assets are completely inaccessible.",
+      "Multi-agent frameworks work best when roles are tightly scoped and data formats are strictly defined.",
+      "Iterative persona refinement is essential for handling ambiguous cross-domain queries.",
     ],
     screenshots: [],
     category: "featured",
@@ -575,29 +541,17 @@ export const blogPosts: BlogPost[] = [
 export const resumeData: ResumeSection[] = [
   {
     type: "experience",
-    title: "Professional Work Experience",
+    title: "Professional Experience",
     items: [
       {
         title: "AI Engineer",
-        subtitle: "Canopus Infosystems",
-        period: "2023 — Present",
-        description: "Leading secure AI and LLM system developments for government and private enterprise client contracts.",
+        subtitle: "Canopus Infosystems Pvt. Ltd. · Indore, (M.P)",
+        period: "Feb 2023 — Present",
+        description: "Joined the ADEO AI team after a successful technical evaluation led by an ADEO Senior Specialist, building production AI for a UAE government entity.",
         details: [
-          "Architected and deployed PaddleOCR and local FAISS vector search pipelines for 80,000+ government archives.",
-          "Configured self-hosted vLLM compatible endpoints to keep data isolated under air-gapped server environments.",
-          "Designed PowerBI Model Context Protocol assistants with LangGraph schema filters.",
-          "Developed distributed scrapers using Playwright and Celery processing thousands of records daily.",
-        ],
-      },
-      {
-        title: "Full Stack Developer",
-        subtitle: "Canopus Infosystems",
-        period: "2022 — 2023",
-        description: "Built scalable web systems and REST endpoints for government and enterprise digital platforms.",
-        details: [
-          "Developed accessible citizen portals using Angular, React, and TypeScript.",
-          "Built database queries using MongoDB and PostgreSQL alongside Redis caches.",
-          "Created CI/CD orchestration scripts using Docker and AWS hosting configurations.",
+          "Delivered AI engineering and backend implementation across 5+ production systems — bilingual RAG platforms, agentic BI assistants, self-hosted LLM deployments, and multi-agent orchestration.",
+          "Built scalable AI applications with 98%+ accuracy for solving complex business problems across multiple domains.",
+          "Presented technical architectures and AI strategies to stakeholders, contributing to approval/continuation of 60%+ of proposed initiatives, while collaborating cross-functionally under Agile delivery.",
         ],
       },
     ],
@@ -607,32 +561,40 @@ export const resumeData: ResumeSection[] = [
     title: "Education",
     items: [
       {
-        title: "Bachelor of Technology in Computer Science & Engineering",
-        subtitle: "State University",
-        period: "2018 — 2022",
+        title: "Bachelor of Science (Computer Science)",
+        subtitle: "Govt. Holkar Science College, Indore",
+        period: "2023",
         description: "Focused on core algorithms, systems architecture, databases, and software engineering concepts.",
       },
     ],
   },
   {
     type: "skills",
-    title: "Technical Expertise Summary",
+    title: "Technical Skills",
     items: [
       {
-        title: "AI & Machine Learning",
-        description: "LangChain, LangGraph, Model Context Protocol (MCP), RAG, Prompt Engineering, PEFT Fine-Tuning (LoRA/QLoRA), Embeddings.",
+        title: "AI/LLM",
+        description: "RAG, LLMs, Multi-Agent Systems, LangGraph, MCP, Embeddings, Reranking, VLMs.",
       },
       {
-        title: "LLM Providers & Deployment",
-        description: "Google Gemini, OpenAI, Anthropic, Ollama, vLLM local GPU hosting.",
+        title: "Frameworks",
+        description: "FastAPI, LangChain, Flask, Node.js, CrewAI.",
       },
       {
-        title: "Backend & Databases",
-        description: "FastAPI, Flask, Node.js, Next.js API Routes, PostgreSQL/PostGIS, MongoDB, Redis.",
+        title: "Models/Serving",
+        description: "OpenAI, Anthropic, Ollama, vLLM.",
       },
       {
-        title: "Frontend & Cloud",
-        description: "React, Next.js, Angular, TailwindCSS, AWS, Docker, Vercel, Conda.",
+        title: "Vector/Data",
+        description: "FAISS, Qdrant, PostgreSQL, MongoDB, Redis, ChromaDB, PineCone.",
+      },
+      {
+        title: "Evaluation/Safety",
+        description: "RAGAS, LangSmith, LLM-as-Judge, Guardrails, PII Detection.",
+      },
+      {
+        title: "Infrastructure",
+        description: "Docker, Kubernetes, AWS, GCP, CI/CD.",
       },
     ],
   },

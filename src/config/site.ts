@@ -3,7 +3,6 @@ import {
   Brain,
   Server,
   Cloud,
-  Layout,
   Wrench,
   Database,
   Cpu,
@@ -35,13 +34,13 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   name: "Harsh Verma",
-  title: "Harsh Verma — AI Engineer & Full Stack Developer",
+  title: "Harsh Verma — AI Engineer",
   description:
-    "AI Engineer specializing in production RAG systems, LLM applications, and full-stack development. Building intelligent systems with Python, LangChain, Google Gemini, and modern web technologies.",
+    "AI Engineer (3.5+ yrs) specializing in production RAG, agentic systems, and self-hosted LLM deployments for enterprise and government clients. Built and shipped bilingual RAG platforms (80K+ documents), MCP-based conversational analytics tools, and multi-agent orchestration systems.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   ogImage: "/og-image.png",
   creator: "Harsh Verma",
-  email: "harshverma@example.com",
+  email: "hv091101@gmail.com",
   navigation: [
     { label: "About", href: "/#about" },
     { label: "Stack", href: "/#stack" },
@@ -55,17 +54,17 @@ export const siteConfig: SiteConfig = {
   socialLinks: [
     {
       label: "GitHub",
-      href: "https://github.com/harshverma",
+      href: "https://github.com/hv0911",
       icon: "github",
     },
     {
       label: "LinkedIn",
-      href: "https://linkedin.com/in/harshverma",
+      href: "https://linkedin.com/in/harshverma991",
       icon: "linkedin",
     },
     {
       label: "Email",
-      href: "mailto:harshverma@example.com",
+      href: "mailto:hv091101@gmail.com",
       icon: "mail",
     },
   ],
@@ -79,12 +78,11 @@ export interface SkillCategoryMeta {
 }
 
 export const skillCategories: SkillCategoryMeta[] = [
-  { slug: "programming", label: "Programming", icon: Code2 },
-  { slug: "ai-ml", label: "AI & ML", icon: Brain },
-  { slug: "llm-providers", label: "LLM Providers", icon: Cpu },
-  { slug: "backend", label: "Backend", icon: Server },
-  { slug: "databases", label: "Databases", icon: Database },
-  { slug: "cloud-devops", label: "Cloud & DevOps", icon: Cloud },
-  { slug: "frontend", label: "Frontend", icon: Layout },
-  { slug: "tools", label: "Tools", icon: Wrench },
+  { slug: "ai-ml", label: "AI / LLM", icon: Brain },
+  { slug: "backend", label: "Frameworks", icon: Server },
+  { slug: "llm-providers", label: "Models / Serving", icon: Cpu },
+  { slug: "programming", label: "Languages", icon: Code2 },
+  { slug: "databases", label: "Vector / Data", icon: Database },
+  { slug: "tools", label: "Evaluation / Safety", icon: Wrench },
+  { slug: "cloud-devops", label: "Infrastructure", icon: Cloud },
 ];

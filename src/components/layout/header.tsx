@@ -48,6 +48,27 @@ export function Header() {
     };
   }, []);
 
+  // Handle hash-based scroll after cross-page navigation (e.g. /resume -> /#projects)
+  useEffect(() => {
+    if (pathname === "/" && window.location.hash) {
+      const hash = window.location.hash.slice(1);
+      // Poll until the target section is rendered (server components may take time)
+      let attempts = 0;
+      const maxAttempts = 60; // 60 * 50ms = 3s max
+      const interval = setInterval(() => {
+        const element = document.getElementById(hash);
+        attempts++;
+        if (element) {
+          clearInterval(interval);
+          element.scrollIntoView({ behavior: "smooth" });
+        } else if (attempts >= maxAttempts) {
+          clearInterval(interval);
+        }
+      }, 50);
+      return () => clearInterval(interval);
+    }
+  }, [pathname]);
+
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     setMobileOpen(false);
     

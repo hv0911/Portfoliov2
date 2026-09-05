@@ -36,14 +36,13 @@ Core focus areas: ${about.focusAreas.join(", ")}`,
       source: "Technology Stack",
       title: "Harsh Verma's Skill Set",
       text: `Harsh Verma's technical skills and stack grouped by category:
-- Programming: Python, TypeScript, JavaScript
-- AI & Machine Learning: LangChain, Retrieval Augmented Generation (RAG), LLMs, Prompt Engineering, Embeddings, Model Context Protocol (MCP), LangGraph
-- LLM Providers & Inference: Google Gemini, OpenAI, Anthropic, Ollama, vLLM
-- Backend: FastAPI, Flask, Node.js, Next.js API Routes, REST APIs, GraphQL, WebRTC, Server-Sent Events (SSE), Real-time Communication
-- Databases: MongoDB, PostgreSQL, Redis
-- Cloud & DevOps: AWS, Docker, Vercel
-- Frontend: React, Next.js, Angular, TailwindCSS
-- Tools: Git, VS Code, Postman, Linux, Conda
+- Languages: Python, SQL, TypeScript, JavaScript
+- AI/LLM: RAG, LLMs, Multi-Agent Systems, LangGraph, MCP, Embeddings, Reranking, VLMs
+- Frameworks: FastAPI, LangChain, Flask, Node.js, CrewAI
+- Models/Serving: OpenAI, Anthropic, Ollama, vLLM
+- Vector/Data: FAISS, Qdrant, PostgreSQL, MongoDB, Redis, ChromaDB, PineCone
+- Evaluation/Safety: RAGAS, LangSmith, LLM-as-Judge, Guardrails, PII Detection
+- Infrastructure: Docker, Kubernetes, AWS, GCP, CI/CD
 All technical skills: ${skillsList}`,
     });
 

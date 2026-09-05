@@ -32,9 +32,9 @@ export async function POST(request: Request) {
     const { Resend } = await import("resend");
     const resend = new Resend(resendApiKey);
 
-    await resend.emails.send({
+    const { data: emailData, error: emailError } = await resend.emails.send({
       from: "Portfolio Contact <onboarding@resend.dev>",
-      to: process.env.CONTACT_EMAIL || "harshverma@example.com",
+      to: process.env.CONTACT_EMAIL || "hv091101@gmail.com",
       replyTo: email,
       subject: `[Portfolio] ${subject}`,
       html: `
@@ -64,6 +64,15 @@ export async function POST(request: Request) {
       `,
     });
 
+    if (emailError) {
+      console.error("[Contact] Resend API error:", emailError);
+      return NextResponse.json(
+        { error: "Failed to send email", details: emailError.message },
+        { status: 500 }
+      );
+    }
+
+    console.log("[Contact] Email sent successfully:", emailData?.id);
     return NextResponse.json({ success: true, message: "Email sent successfully" });
   } catch (error) {
     console.error("[Contact] Error:", error);

@@ -21,7 +21,7 @@ export function StackSection({ data }: StackSectionProps) {
           id="stack-heading"
           label="Technology Stack"
           title="AI Engineering Stack"
-          description="The tools and technologies I use to build production AI systems and full-stack applications."
+          description="The tools and technologies I use to build production AI systems and intelligent applications."
         />
 
         <motion.div
@@ -38,26 +38,46 @@ export function StackSection({ data }: StackSectionProps) {
 
             if (categorySkills.length === 0) return null;
 
+            const isFeatured = category.slug === "ai-ml";
             const Icon = category.icon;
 
             return (
               <motion.div
                 key={category.slug}
                 variants={fadeUp}
-                className="card-glow group rounded-xl border border-border bg-card/50 p-5 transition-all duration-300 hover:border-border/80 hover:bg-card"
+                className={`card-glow group rounded-xl border p-5 transition-all duration-300 ${
+                  isFeatured
+                    ? "sm:col-span-2 border-accent/40 bg-gradient-to-br from-accent/[0.04] via-card/70 to-purple-500/[0.03] hover:border-accent/70"
+                    : "border-border bg-card/50 hover:border-border/80 hover:bg-card"
+                }`}
               >
                 <div className="mb-4 flex items-center gap-3">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-accent/10 text-accent transition-colors group-hover:bg-accent/15">
+                  <div className={`flex h-9 w-9 items-center justify-center rounded-lg transition-colors ${
+                    isFeatured
+                      ? "bg-accent/20 text-accent animate-pulse"
+                      : "bg-accent/10 text-accent group-hover:bg-accent/15"
+                  }`}>
                     <Icon className="h-4 w-4" />
                   </div>
-                  <h3 className="text-sm font-semibold">{category.label}</h3>
+                  <h3 className="text-sm font-semibold flex items-center gap-2">
+                    {category.label}
+                    {isFeatured && (
+                      <span className="inline-flex items-center rounded-full bg-accent/20 px-1.5 py-0.5 text-[10px] font-medium text-accent">
+                        Specialty
+                      </span>
+                    )}
+                  </h3>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
                   {categorySkills.map((skill) => (
                     <Badge
                       key={skill._id || skill.id}
-                      variant="secondary"
-                      className="text-xs font-normal transition-colors hover:bg-accent/10 hover:text-accent"
+                      variant={isFeatured ? "default" : "secondary"}
+                      className={`text-xs font-normal transition-colors ${
+                        isFeatured
+                          ? "bg-accent/10 text-accent hover:bg-accent/20 border border-accent/20"
+                          : "hover:bg-accent/10 hover:text-accent"
+                      }`}
                     >
                       {skill.name}
                     </Badge>

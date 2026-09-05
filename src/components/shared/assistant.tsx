@@ -5,7 +5,6 @@ import { motion, AnimatePresence } from "framer-motion";
 import { MessageSquare, X, Send, Sparkles, Loader2, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { suggestedQuestions } from "@/lib/data";
 import { cn } from "@/lib/utils";
 import type { ChatMessage } from "@/types";
@@ -146,8 +145,8 @@ export function AIAssistant() {
           m.id === assistantMsgId ? { ...m, isStreaming: false } : m
         )
       );
-    } catch (err: any) {
-      setError(err.message || "An unexpected error occurred.");
+    } catch (err: unknown) {
+      setError((err as Error).message || "An unexpected error occurred.");
       // Remove loading bubble on failure
       setMessages((prev) => prev.filter((m) => m.id !== assistantMsgId));
     } finally {

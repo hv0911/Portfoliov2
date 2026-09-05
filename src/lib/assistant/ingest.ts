@@ -97,8 +97,8 @@ ${proj.lessonsLearned?.length ? `Lessons Learned:\n${proj.lessonsLearned.map((l)
 
     vectorStore.saveStore(processedChunks);
     return { success: true, count: processedChunks.length };
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("[Ingest] Ingestion pipeline failed:", error);
-    return { success: false, count: 0, error: error.message || String(error) };
+    return { success: false, count: 0, error: (error as Error).message || String(error) };
   }
 }

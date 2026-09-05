@@ -140,9 +140,9 @@ export const resumeQuery = `*[_type == "resume"] {
   }
 }`;
 
-export async function getBlogPosts(): Promise<any[]> {
+export async function getBlogPosts(): Promise<unknown[]> {
   try {
-    const data = await client.fetch<any[]>(blogPostsQuery);
+    const data = await client.fetch<unknown[]>(blogPostsQuery);
     return data && data.length > 0 ? data : (await import("../data")).blogPosts;
   } catch (error) {
     console.error("Error fetching blog posts from Sanity, using fallback:", error);
@@ -150,9 +150,9 @@ export async function getBlogPosts(): Promise<any[]> {
   }
 }
 
-export async function getResumeData(): Promise<any[]> {
+export async function getResumeData(): Promise<unknown[]> {
   try {
-    const data = await client.fetch<any[]>(resumeQuery);
+    const data = await client.fetch<unknown[]>(resumeQuery);
     return data && data.length > 0 ? data : (await import("../data")).resumeData;
   } catch (error) {
     console.error("Error fetching resume from Sanity, using fallback:", error);

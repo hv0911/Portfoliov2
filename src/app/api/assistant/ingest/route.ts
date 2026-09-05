@@ -22,7 +22,7 @@ export async function POST(request: Request) {
       success: true,
       message: `Ingestion completed successfully. Vector index updated with ${result.count} chunks.`,
     });
-  } catch (error: any) {
-    return NextResponse.json({ error: error.message }, { status: 500 });
+  } catch (error: unknown) {
+    return NextResponse.json({ error: (error as Error).message }, { status: 500 });
   }
 }

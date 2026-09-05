@@ -1,6 +1,5 @@
 import fs from "fs";
 import path from "path";
-import { GoogleGenAI } from "@google/generative-ai";
 
 export interface DocumentChunk {
   id: string;
